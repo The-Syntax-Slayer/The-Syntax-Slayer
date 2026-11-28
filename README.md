@@ -323,6 +323,29 @@ whiteboard planning to production-level cloud deployments.
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- 💼 FREELANCE SERVICES                                                     -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+### 💼 Freelance Services — Websites & Business Software in Mumbai
+
+I build fast, mobile-first websites for small businesses, business systems (billing, customers, stock), and AI automation with chatbots and RAG.
+
+- 🌐 [Website Development in Mumbai — from ₹19,999](https://www.samadshaikh.dev/services/website-development-mumbai)
+- 🧾 [Business Software in Mumbai — CRM, Billing & Inventory, from ₹39,999](https://www.samadshaikh.dev/services/business-software-mumbai)
+- 🤖 [AI Automation in Mumbai — Chatbots, RAG & Business Automation](https://www.samadshaikh.dev/services/ai-automation-mumbai)
+- 📍 [Freelance Developer in Bandra, Mumbai](https://www.samadshaikh.dev/services/freelance-developer-bandra)
+
+🔗 [samadshaikh.dev](https://www.samadshaikh.dev/) · [Book a free demo](https://www.samadshaikh.dev/connect)
+
+Key projects: [Octopal](https://github.com/The-Syntax-Slayer/Octopal) · [MockMate AI](https://github.com/The-Syntax-Slayer/MockMate-AI) · [Browser-Harness](https://github.com/The-Syntax-Slayer/browser-harness) · [LegalEase](https://github.com/The-Syntax-Slayer/Legal-Ease) · [Auto-Code-Rover](https://github.com/The-Syntax-Slayer/auto-code-rover)
+
+</div>
+
+<br/>
+
 <!-- 🌐 CONNECT WITH ME                                                          -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
